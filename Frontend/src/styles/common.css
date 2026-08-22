@@ -1,0 +1,539 @@
+/* =========================================
+   FarmSure Common Styles
+   ========================================= */
+
+.page-container {
+  min-height: 100vh;
+  background: #f8fafc;
+}
+
+.page-content {
+  padding: 24px;
+}
+
+.page-header {
+  margin-bottom: 24px;
+}
+
+.page-title {
+  font-size: 24px;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.page-subtitle {
+  margin-top: 6px;
+  font-size: 14px;
+  color: #64748b;
+}
+
+
+/* =========================================
+   Cards
+   ========================================= */
+
+.content-card {
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  background: white;
+  padding: 24px;
+  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.05);
+}
+
+.content-card-header {
+  margin-bottom: 20px;
+}
+
+.content-card-title {
+  font-size: 18px;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.content-card-description {
+  margin-top: 4px;
+  font-size: 14px;
+  color: #64748b;
+}
+
+
+/* =========================================
+   Forms
+   ========================================= */
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.form-group label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #334155;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  padding: 11px 14px;
+  background: white;
+  color: #0f172a;
+  outline: none;
+  transition: 0.2s;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  border-color: #16a34a;
+  box-shadow: 0 0 0 3px rgba(22, 163, 74, 0.1);
+}
+
+
+/* =========================================
+   Buttons
+   ========================================= */
+
+.btn-primary {
+  border: none;
+  border-radius: 10px;
+  background: #15803d;
+  padding: 11px 18px;
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.btn-primary:hover {
+  background: #166534;
+}
+
+.btn-secondary {
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  background: white;
+  padding: 11px 18px;
+  color: #334155;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.btn-secondary:hover {
+  background: #f8fafc;
+}
+
+
+/* =========================================
+   Status badges
+   ========================================= */
+
+.status-badge {
+  display: inline-flex;
+  align-items: center;
+  border-radius: 999px;
+  padding: 5px 10px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.status-active {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.status-pending {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.status-completed {
+  background: #dbeafe;
+  color: #1e40af;
+}
+
+.status-cancelled {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+
+/* =========================================
+   Tables
+   ========================================= */
+
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.data-table th {
+  padding: 14px 16px;
+  background: #f8fafc;
+  color: #475569;
+  font-size: 12px;
+  font-weight: 700;
+  text-align: left;
+}
+
+.data-table td {
+  padding: 16px;
+  border-top: 1px solid #e2e8f0;
+  color: #334155;
+  font-size: 14px;
+}
+
+.data-table tr:hover {
+  background: #f8fafc;
+}
+
+
+/* =========================================
+   Authentication
+   ========================================= */
+
+.auth-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f8fafc;
+  padding: 24px;
+}
+
+.auth-container {
+  width: 100%;
+  max-width: 440px;
+}
+
+.auth-brand {
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.auth-logo {
+  color: #15803d;
+  font-size: 36px;
+  font-weight: 800;
+}
+
+.auth-tagline {
+  margin-top: 6px;
+  color: #64748b;
+  font-size: 14px;
+}
+
+.auth-card {
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  background: white;
+  padding: 32px;
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.08);
+}
+
+.auth-heading h2 {
+  color: #0f172a;
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.auth-heading p {
+  margin-top: 6px;
+  color: #64748b;
+  font-size: 14px;
+}
+
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  margin-top: 24px;
+}
+
+.auth-submit {
+  width: 100%;
+  margin-top: 4px;
+}
+
+.auth-error {
+  margin-top: 18px;
+  border-radius: 10px;
+  background: #fee2e2;
+  padding: 12px 14px;
+  color: #991b1b;
+  font-size: 13px;
+}
+
+.auth-success {
+  margin-top: 18px;
+  border-radius: 10px;
+  background: #dcfce7;
+  padding: 12px 14px;
+  color: #166534;
+  font-size: 13px;
+}
+
+.auth-footer {
+  margin-top: 24px;
+  text-align: center;
+  color: #64748b;
+  font-size: 14px;
+}
+
+.auth-link {
+  margin-left: 5px;
+  border: none;
+  background: none;
+  color: #15803d;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.auth-link:hover {
+  color: #166534;
+}
+
+/* =========================================
+   Admin
+   ========================================= */
+
+.btn-danger {
+  border: none;
+  border-radius: 9px;
+  background: #fee2e2;
+  padding: 8px 12px;
+  color: #b91c1c;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.btn-danger:hover {
+  background: #fecaca;
+}
+
+.role-badge {
+  display: inline-flex;
+  align-items: center;
+  border-radius: 999px;
+  background: #f1f5f9;
+  padding: 5px 10px;
+  color: #475569;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+.empty-state {
+  padding: 40px 20px;
+  text-align: center;
+  color: #64748b;
+  font-size: 14px;
+}
+
+
+/* =========================================
+   Platform Settings
+   ========================================= */
+
+.settings-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.theme-toggle {
+  position: relative;
+  display: flex;
+  min-width: 105px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  border: 1px solid #cbd5e1;
+  border-radius: 999px;
+  background: #f8fafc;
+  padding: 6px 8px 6px 12px;
+  color: #334155;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.theme-toggle-active {
+  background: #1e293b;
+  color: white;
+  border-color: #334155;
+}
+
+.toggle-circle {
+  display: block;
+  height: 22px;
+  width: 22px;
+  border-radius: 50%;
+  background: white;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+}
+
+.toggle-circle-active {
+  background: #475569;
+}
+
+/* =========================================
+   Full Application Dark Mode
+   ========================================= */
+
+html.dark-mode,
+html.dark-mode body {
+  background: #0f172a;
+  color: #e2e8f0;
+}
+
+html.dark-mode #root {
+  min-height: 100vh;
+  background: #0f172a;
+}
+
+/* Dashboard */
+html.dark-mode .page-container {
+  background: #0f172a;
+}
+
+/* Cards */
+html.dark-mode .content-card {
+  background: #1e293b;
+  border-color: #334155;
+}
+
+/* Text */
+html.dark-mode .page-title,
+html.dark-mode .content-card-title {
+  color: #f8fafc;
+}
+
+html.dark-mode .page-subtitle,
+html.dark-mode .content-card-description {
+  color: #94a3b8;
+}
+
+/* Tables */
+html.dark-mode .data-table th {
+  background: #0f172a;
+  color: #cbd5e1;
+}
+
+html.dark-mode .data-table td {
+  border-color: #334155;
+  color: #cbd5e1;
+}
+
+html.dark-mode .data-table tr:hover {
+  background: #273449;
+}
+
+/* Forms */
+html.dark-mode .form-group label {
+  color: #cbd5e1;
+}
+
+html.dark-mode .form-group input,
+html.dark-mode .form-group select,
+html.dark-mode .form-group textarea {
+  background: #0f172a;
+  border-color: #475569;
+  color: #f8fafc;
+}
+
+/* Empty states */
+html.dark-mode .empty-state {
+  color: #94a3b8;
+}
+
+
+/* =========================================
+   Dashboard Tailwind Elements
+   ========================================= */
+
+html.dark-mode .bg-white {
+  background-color: #1e293b !important;
+}
+
+html.dark-mode .bg-slate-50 {
+  background-color: #0f172a !important;
+}
+
+html.dark-mode .bg-slate-100 {
+  background-color: #1e293b !important;
+}
+
+html.dark-mode .text-slate-900 {
+  color: #f8fafc !important;
+}
+
+html.dark-mode .text-slate-800 {
+  color: #e2e8f0 !important;
+}
+
+html.dark-mode .text-slate-700 {
+  color: #cbd5e1 !important;
+}
+
+html.dark-mode .text-slate-600,
+html.dark-mode .text-slate-500 {
+  color: #94a3b8 !important;
+}
+
+html.dark-mode .border-slate-200,
+html.dark-mode .border-slate-300 {
+  border-color: #334155 !important;
+}
+
+/* Sidebar / header */
+html.dark-mode aside {
+  background: #1e293b;
+  border-color: #334155;
+}
+
+html.dark-mode header {
+  background: #1e293b;
+  border-color: #334155;
+}
+
+/* Hover states */
+html.dark-mode .hover\:bg-slate-50:hover {
+  background-color: #273449 !important;
+}
+
+/* Login / Register */
+html.dark-mode .auth-page {
+  background: #0f172a;
+}
+
+html.dark-mode .auth-card {
+  background: #1e293b;
+  border-color: #334155;
+}
+
+html.dark-mode .auth-heading h2 {
+  color: #f8fafc;
+}
+
+html.dark-mode .auth-heading p,
+html.dark-mode .auth-footer {
+  color: #94a3b8;
+}
+
+html.dark-mode .auth-form input,
+html.dark-mode .auth-form select {
+  background: #0f172a;
+  border-color: #475569;
+  color: #f8fafc;
+}
